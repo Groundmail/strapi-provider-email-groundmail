@@ -69,7 +69,7 @@
   "devDependencies": {
     "tsup": "^9.0.0",
     "typescript": "^6.0.3",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.2"
   },
   "scripts": {
     "build": "tsup src/index.ts --format esm,cjs --dts --target node18 --external groundmail --clean",
